@@ -163,6 +163,18 @@
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TASLP 2026</div><img src='./images/spectral-diffusion-vocoder.jpg' alt="Singing voice synthesis pipeline from score to waveform" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Spectral Diffusion Vocoder for High-Fidelity Pitch-Accurate Singing Voice Synthesis](https://ieeexplore.ieee.org/document/11488587/) Runxuan Yang, **Kai Li**, Xiaolin Hu. **IEEE Transactions on Audio, Speech and Language Processing (TASLP), vol. 34, pp. 2504–2514, 2026.**
+
+- SDV uses diffusion to generate a full-resolution log-magnitude spectrogram, then recovers phase separately. The two-stage vocoder improves pitch accuracy in high-register singing, including opera.
+
+- <a href="https://github.com/aqtq314/SDV"><img src="https://img.shields.io/github/stars/aqtq314/SDV?style=social&amp;label=Code+Stars" alt="SDV code on GitHub"></a>
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TGRS 2026</div><img src='./images/co2s.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
