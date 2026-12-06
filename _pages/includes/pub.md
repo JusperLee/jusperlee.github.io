@@ -3,6 +3,20 @@
 
 > ( <sup>*</sup> equal contribution, <sup>#</sup> corresponding author)
 
+# 2027
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='./images/referential-dangling.png' alt="Referential dangling: a compressor keeps the answer sentence but drops the sentence that defines its referent" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Relevant but Incomplete: Referential Dangling as a Paradigm-Level Failure Mode in Hard Prompt Compression](https://arxiv.org/abs/2608.04569) Zhengpei Hu, **Kai Li**, Dapeng Fu, Xuechao Zou, Yuanhao Tang, Yue Li, Tengfei Cao, Jianqiang Huang. **AAAI 2027, Main Technical Track.**
+
+- Hard prompt compressors score text units independently, so they can keep a span that contains the answer while deleting the span that defines the entity it refers to. The paper calls this referential dangling, finds it in all six hard compressors tested, and shows that restoring the missing context at the same token budget recovers much of the lost QA accuracy.
+
+- [![Project-Page](https://img.shields.io/badge/Project_Page-Online-brightgreen)](https://cslikai.cn/Referential-Dangling/) \| <a href="https://github.com/JusperLee/Referential-Dangling"><img src="https://img.shields.io/github/stars/JusperLee/Referential-Dangling?style=social&amp;label=Code+Stars" alt="Referential-Dangling code on GitHub"></a> \| [![Detector Model](https://img.shields.io/badge/Huggingface-Detector-orange?logo=huggingface)](https://huggingface.co/JusperLee/referential-dangling-detector) \| [OpenReview](https://openreview.net/forum?id=JajVDHyZFh)
+
+</div>
+</div>
+
 # 2026
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='./images/falcon.png' alt="Falcon model architecture" width="100%"></div></div>
